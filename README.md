@@ -8,7 +8,7 @@ This is a test version. Thanks for trying it!
 
 ## Download
 
-Go to the **[latest release](https://github.com/malachinelsonphotos3-dotcom/muri/releases/latest)** and pick your file under **Assets**.
+Go to the **[latest release](https://github.com/Malachinelson139/muri/releases/latest)** and pick your file under **Assets**.
 
 ### Windows
 
